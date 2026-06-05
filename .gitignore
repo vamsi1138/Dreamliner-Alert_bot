@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+last_state.json
+storage_state.json
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
